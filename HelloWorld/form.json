@@ -1,0 +1,16 @@
+{
+    "elements": [
+        {
+            "type": "Label",
+            "caption": "Hello World Modul - Testfeld"
+        }
+    ],
+    "actions": [
+        {
+            "type": "Button",
+            "caption": "Sage Hallo",
+            "onClick": "echo HW_SayHello($id);"
+        }
+    ],
+    "status": []
+}
